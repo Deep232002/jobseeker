@@ -1,0 +1,13 @@
+@import "tailwindcss";
+:root{
+  font-family:Roboto, sans-serif;
+  /* background-color: #e4f0fa;  
+  color: #1F2937; */
+ 
+}
+
+body{
+ margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
